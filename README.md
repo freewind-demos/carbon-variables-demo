@@ -1,12 +1,12 @@
-# Carbon 变量和类型
+# Carbon variables
 
 ## 启动
 
 ```bash
-carbon translate variables.carbon
+carbon translate carbon-variables-demo/*.carbon
 ```
 
-## 变量
+## 教程
 
-- `var` - 可变变量
-- `let` - 常量
+Carbon variables 示例。
+
